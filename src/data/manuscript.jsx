@@ -555,7 +555,7 @@ export const MANUSCRIPT_DATA = {
             </p>
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="src/images/conceptual-framework.png"
+                src="/conceptual-framework.png"
                 alt="Conceptual Framework (IPO Model) of the BATSU-WISE System"
                 className="max-w-full h-auto"
               />
@@ -613,7 +613,7 @@ export const MANUSCRIPT_DATA = {
             </p>
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="src/images/agile.png"
+                src="/agile.png"
                 alt="Agile Development Model"
                 className="max-w-full h-auto"
               />
@@ -992,7 +992,7 @@ export const MANUSCRIPT_DATA = {
             {/* Placeholder for Use Case Diagram */}
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="src/images/use-case-diagram.png"
+                src="/use-case-diagram.png"
                 alt="Use Case Diagram of the BATSU-WISE System"
                 className="max-w-full h-auto"
               />
@@ -1208,7 +1208,7 @@ export const MANUSCRIPT_DATA = {
             {/* Context Diagram Placeholder */}
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="src/images/context-diagram.png"
+                src="/context-diagram.png"
                 alt="Context Diagram of the BATSU-WISE System"
                 className="max-w-full h-auto"
               />
@@ -1299,7 +1299,7 @@ export const MANUSCRIPT_DATA = {
 
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="src/images/system-architecture.png"
+                src="/system-architecture.png"
                 alt="System Architecture of the BATSU-WISE System"
                 className="max-w-full h-auto"
               />
@@ -1347,7 +1347,7 @@ export const MANUSCRIPT_DATA = {
 
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="src/images/data-flow-diagram.png"
+                src="/data-flow-diagram.png"
                 alt="Data Flow Diagram of the BATSU-WISE System"
                 className="max-w-full h-auto"
               />
