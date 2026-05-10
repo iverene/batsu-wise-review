@@ -1,6 +1,6 @@
 // src/data/manuscript.jsx
 export const MANUSCRIPT_DATA = {
-  "Introduction": {
+  "Background of the Study": {
     content: (
       <div className="space-y-4">
         <p>The <strong>Introduction</strong> sets the stage for the research...</p>
@@ -22,6 +22,25 @@ export const MANUSCRIPT_DATA = {
         </table>
       </div>
     )
+  },
+  "Client Requirements Analysis": {
+    isParent: true, // Flag to identify this has sub-sections
+    summary: "This chapter details the technical and research approach used in the study.",
+    subSections: [
+      {
+        title: "Research Design",
+        content: <p>We used a <strong>Developmental Research</strong> design...</p>
+      },
+      {
+        title: "System Architecture",
+        content: (
+          <div className="space-y-4">
+            <p>The system follows a <strong>Client-Server</strong> architecture.</p>
+            <img src="/path-to-diagram.png" className="rounded-lg border" />
+          </div>
+        )
+      }
+    ]
   }
-  // Add 50 more sections here without bloating the UI code!
+  
 };

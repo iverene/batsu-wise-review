@@ -1,9 +1,9 @@
 import Accordion from "../components/Shared/Accordion";
 
 const CHAPTERS = [
-  { id: 1, title: "Introduction", icon: "📖", sections: ["Introduction", "Background of the Study", "Problem Statement", "Significance"] },
-  { id: 2, title: "Review of Related Literature", icon: "📚", sections: ["Related Systems", "Local Lit", "Synthesis"] },
-  { id: 3, title: "Methodology", icon: "🔬", sections: ["Design", "Diagrams", "Technology"] },
+  { id: 1, title: "Introduction", icon: "📖", sections: ["Background of the Study", "Objectives of the Study", "Scope and Delimitations", "Significance of the Study", "Definition of Terms"] },
+  { id: 2, title: "Literature Review", icon: "📚", sections: ["Related Systems", "Related Technologies", "Conceptual Framework"] },
+  { id: 3, title: "Methodology", icon: "🔬", sections: ["Research Design", "Client Requirements Analysis", "System Architecture", "AI Integration Design", "Development Tools and Technologies", "Implementation Procedure", "Testing and Evaluation", "Evaluation Methods", "Ethical Considerations"] },
 ];
 
 export default function Chapters({ dark, setPage, setSelectedSection }) {
