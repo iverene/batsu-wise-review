@@ -211,6 +211,119 @@ content: (
 ]
   },
 
-
+  "Related Systems": {
+    isParent: true,
+    summary: "Evaluation of existing water management solutions and the identification of research gaps[cite: 144].",
+    subSections: [
+      {
+        title: "Comparative Analysis of Existing Systems",
+        content: (
+          <div className="space-y-6">
+            <p>
+              The proposed study builds upon a synthesis of existing water management research, identifying a persistent technological divide between high-precision hardware systems and administrative decision support[cite: 245, 246].
+            </p>
+            <div className="overflow-x-auto">
+              <table className="min-w-full border-collapse border border-gray-300">
+                <thead>
+                  <tr className="bg-gray-100">
+                    <th className="border p-2">Research Study</th>
+                    <th className="border p-2">Key Features & Functionalities</th>
+                    <th className="border p-2">Identified Gaps & Limitations</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="border p-2 font-semibold">Humnabadkar et al. (2024)</td>
+                    <td className="border p-2 text-sm">Real-time pH, turbidity, and flow monitoring via ESP32 with threshold-based alerts[cite: 145, 146].</td>
+                    <td className="border p-2 text-sm italic">Lacks sophisticated Decision Support (DSS), long-term demand forecasting, or predictive analytics[cite: 148, 149].</td>
+                  </tr>
+                  <tr>
+                    <td className="border p-2 font-semibold">Rajanbabu et al. (2025)</td>
+                    <td className="border p-2 text-sm">WARM-IoT system using fuzzy logic to optimize electricity and regulate motor operations[cite: 154, 156].</td>
+                    <td className="border p-2 text-sm italic">Heavy reliance on automated hardware sensors that are not feasible in manual-recording environments[cite: 159].</td>
+                  </tr>
+                  <tr>
+                    <td className="border p-2 font-semibold">Mencias et al. (2024)</td>
+                    <td className="border p-2 text-sm">eBillH20 system for automated billing calculation and SMS notifications[cite: 188, 189].</td>
+                    <td className="border p-2 text-sm italic">Strictly transactional; lacks demand forecasting, anomaly detection, or intelligent decision support[cite: 191, 195].</td>
+                  </tr>
+                  <tr>
+                    <td className="border p-2 font-semibold">Lall et al. (2024)</td>
+                    <td className="border p-2 text-sm">Retrofit framework using deep learning (ResNet-18) for automated analog meter reading[cite: 227, 228].</td>
+                    <td className="border p-2 text-sm italic">Absence of a DSS capable of supporting predictive analytics and institution-wide recommendations[cite: 230, 231].</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm">
+              <strong>Synthesis of Gaps:</strong> While current research excels in specific monitoring or billing roles, a recurring gap is the absence of a comprehensive <strong>Decision Support System (DSS)</strong> capable of transforming raw data into proactive administrative actions[cite: 246, 247, 248].
+            </p>
+          </div>
+        )
+      }
+    ]
+  },
+  "Related Technologies": {
+    isParent: true,
+    summary: "Technical frameworks, tools, and platforms utilized to develop the integrated system[cite: 819, 820].",
+    subSections: [
+      {
+        title: "System Development Stack",
+        content: (
+          <div className="space-y-4">
+            <p>The development of <strong>BATSU-WISE</strong> utilizes a modern full-stack architecture selected for institutional scalability and performance[cite: 819, 820].</p>
+            <ul className="list-disc pl-5 space-y-3">
+              <li>
+                <strong>Frontend (React.js & Tailwind CSS):</strong> React provides a lightweight, mobile-first experience essential for GSO field personnel[cite: 826]. Tailwind CSS supports high-contrast, custom dashboard aesthetics tailored for administrative oversight[cite: 831, 833].
+              </li>
+              <li>
+                <strong>Backend (Node.js & Express.js):</strong> Node.js handles high-speed concurrent processing for institutional demand[cite: 845]. Express.js offers a flexible, custom architecture without the constraints of opinionated frameworks[cite: 835, 836].
+              </li>
+              <li>
+                <strong>Database (Supabase / PostgreSQL):</strong> PostgreSQL is utilized for its superior handling of low data latency and complex relational queries required for predictive analytics[cite: 849, 855].
+              </li>
+              <li>
+                <strong>Intelligence (Google Gemini & OCR.space):</strong> The <strong>OCR.space API</strong> automates data ingestion from submeter photos[cite: 797, 860]. <strong>Google Gemini AI</strong> integrates diverse datasets for demand forecasting, anomaly detection, and actionable recommendations[cite: 802, 863, 814].
+              </li>
+            </ul>
+          </div>
+        )
+      }
+    ]
+  },
+  "Conceptual Framework": {
+    isParent: true,
+    summary: "The Input-Process-Output (IPO) model illustrating the transformation of data into strategic insights[cite: 354, 355].",
+    subSections: [
+      {
+        title: "IPO Model Blueprint",
+        content: (
+          <div className="space-y-4">
+            <p>
+              The framework follows an <strong>Input-Process-Output (IPO)</strong> model designed to resolve operational inefficiencies by centralizing water-related data into a unified digital environment[cite: 354, 355].
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+              <div className="p-3 border rounded bg-blue-50">
+                <h4 className="font-bold border-b mb-2">INPUT</h4>
+                <p className="text-xs italic">User Credentials, Submeter Photos, Water Quality Records, and Contextual Academic Events[cite: 377, 378, 379].</p>
+              </div>
+              <div className="p-3 border rounded bg-green-50">
+                <h4 className="font-bold border-b mb-2">PROCESS</h4>
+                <p className="text-xs italic">OCR Extraction & Verification, Automated Consumption Computation, and AI-Powered Analytical Services[cite: 380, 381, 384].</p>
+              </div>
+              <div className="p-3 border rounded bg-yellow-50">
+                <h4 className="font-bold border-b mb-2">OUTPUT</h4>
+                <p className="text-xs italic">Interactive Dashboards, Demand Forecasts, Anomaly Alerts, and Proactive Decision Support[cite: 385, 386, 387].</p>
+              </div>
+            </div>
+            <p className="text-sm">
+              This transition from raw input to analytical output aims to reduce resource wastage and promote sustainable management practices campus-wide[cite: 388, 51].
+            </p>
+          </div>
+        )
+      }
+    ]
+  },
   
-};
+
+  };
