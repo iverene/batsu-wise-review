@@ -1,0 +1,48 @@
+import { useState } from "react";
+import Sidebar from "./components/Layout/Sidebar";
+import Navbar from "./components/Layout/Navbar";
+import Chapters from "./pages/Chapters";
+import SectionDetail from "./pages/SectionDetail";
+import QA from "./pages/QA";
+
+export default function App() {
+  const [page, setPage] = useState("chapters");
+  const [dark, setDark] = useState(false);
+  const [collapsed, setCollapsed] = useState(false);
+  const [selectedSection, setSelectedSection] = useState(null);
+
+  return (
+    <div
+      className={`min-h-screen flex ${dark ? "bg-gray-900 text-white" : "bg-gray-50 text-gray-900"}`}
+    >
+      <Sidebar
+        page={page}
+        setPage={setPage}
+        dark={dark}
+        collapsed={collapsed}
+        setCollapsed={setCollapsed}
+      />
+      <div className="flex-1 flex flex-col">
+        <Navbar page={page} dark={dark} setDark={setDark} />
+        <main className="flex-1">
+          {page === "chapters" && (
+            <Chapters
+              dark={dark}
+              setPage={setPage}
+              setSelectedSection={setSelectedSection}
+            />
+          )}
+
+          {page === "section-detail" && (
+            <SectionDetail
+              sectionName={selectedSection}
+              setPage={setPage}
+              dark={dark}
+            />
+          )}
+          {page === "qa" && <QA dark={dark} />}
+        </main>
+      </div>
+    </div>
+  );
+}
