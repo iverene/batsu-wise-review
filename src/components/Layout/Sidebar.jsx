@@ -8,6 +8,13 @@ const NAV_ITEMS = [
 ];
 
 export default function Sidebar({ page, setPage, dark, collapsed, setCollapsed }) {
+  
+  // Helper to handle navigation and auto-collapse
+  const handleNavigation = (id) => {
+    setPage(id);
+    setCollapsed(true); // Automatically collapses the sidebar
+  };
+
   return (
     <aside className={`flex flex-col h-screen sticky top-0 transition-all duration-300 ${collapsed ? "w-16" : "w-60"} ${dark ? "bg-gray-900 border-gray-800" : "bg-white border-gray-100"} border-r z-30 shrink-0`}>
       <div className={`flex items-center gap-3 px-4 py-5 border-b ${dark ? "border-gray-800" : "border-gray-100"}`}>
@@ -25,7 +32,9 @@ export default function Sidebar({ page, setPage, dark, collapsed, setCollapsed }
         {NAV_ITEMS.map(item => {
           const active = page === item.id;
           return (
-            <button key={item.id} onClick={() => setPage(item.id)}
+            <button 
+              key={item.id} 
+              onClick={() => handleNavigation(item.id)} // Use the helper here
               className={`flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 w-full text-left group ${active ? "text-white shadow-md" : dark ? "text-gray-400 hover:bg-gray-800 hover:text-white" : "text-gray-600 hover:bg-gray-50 hover:text-gray-900"}`}
               style={active ? { background: PRIMARY } : {}}>
               <Icon d={item.icon} size={18} className="shrink-0" />
