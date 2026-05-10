@@ -5,7 +5,7 @@ const NAV_ITEMS = [
 ];
 
 export default function TopBar({ page, dark, setDark }) {
-  const label = NAV_ITEMS.find(n => n.id === page)?.label || "Dashboard";
+  const label = NAV_ITEMS.find(n => n.id === page)?.label || "Summary";
   return (
     <header className={`sticky top-0 z-20 flex items-center justify-between px-6 py-4 border-b ${dark ? "bg-gray-900 border-gray-800" : "bg-white border-gray-100"}`}>
       <div>

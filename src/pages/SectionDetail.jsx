@@ -42,7 +42,7 @@ export default function SectionDetail({ sectionName, setPage, dark }) {
   };
 
   return (
-    <div className="p-6 max-w-3xl mx-auto">
+    <div className="p-6 max-w-4xl mx-auto">
       {/* Back Button */}
       <button 
         onClick={() => setPage("chapters")} 

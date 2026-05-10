@@ -24,7 +24,7 @@ export default function App() {
       />
       <div className="flex-1 flex flex-col">
         <Navbar page={page} dark={dark} setDark={setDark} />
-        <main className="flex-1">
+        <main className="flex-1 w-full overflow-y-auto">
           {page === "chapters" && (
             <Chapters
               dark={dark}
