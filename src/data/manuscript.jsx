@@ -541,7 +541,7 @@ export const MANUSCRIPT_DATA = {
   "Conceptual Framework": {
     isParent: true,
     summary:
-      "The Input-Process-Output (IPO) model illustrating the transformation of data into strategic insights[cite: 354, 355].",
+      "The Input-Process-Output (IPO) model illustrating the transformation of data into strategic insights.",
     subSections: [
       {
         title: "IPO Model Blueprint",
@@ -553,34 +553,39 @@ export const MANUSCRIPT_DATA = {
               resolve operational inefficiencies by centralizing water-related
               data into a unified digital environment[cite: 354, 355].
             </p>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
-              <div className="p-3 border rounded bg-blue-50">
-                <h4 className="font-bold border-b mb-2">INPUT</h4>
-                <p className="text-xs italic">
-                  User Credentials, Submeter Photos, Water Quality Records, and
-                  Contextual Academic Events[cite: 377, 378, 379].
-                </p>
-              </div>
-              <div className="p-3 border rounded bg-green-50">
-                <h4 className="font-bold border-b mb-2">PROCESS</h4>
-                <p className="text-xs italic">
-                  OCR Extraction & Verification, Automated Consumption
-                  Computation, and AI-Powered Analytical Services[cite: 380,
-                  381, 384].
-                </p>
-              </div>
-              <div className="p-3 border rounded bg-yellow-50">
-                <h4 className="font-bold border-b mb-2">OUTPUT</h4>
-                <p className="text-xs italic">
-                  Interactive Dashboards, Demand Forecasts, Anomaly Alerts, and
-                  Proactive Decision Support[cite: 385, 386, 387].
-                </p>
-              </div>
+            <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
+              <img
+                src="src/images/conceptual-framework.png"
+                alt="Conceptual Framework (IPO Model) of the BATSU-WISE System"
+                className="max-w-full h-auto"
+              />
+              <p className="text-xs text-gray-500 mt-4 font-medium uppercase tracking-wider">
+                Figure 1: Conceptual Framework of the Study
+              </p>
             </div>
+            <div className="space-y-6 text-sm leading-relaxed">
+  <p>
+    The framework establishes a logical progression that begins with the <strong>Input phase</strong>, which serves as the critical foundation by centralizing raw data from campus infrastructure. This phase integrates secure User Credentials, monthly submeter readings with photo-logs, quarterly potability results, and maintenance records, all contextualized by academic calendars to ensure operations align with the university's actual cycles.
+  </p>
+
+  <p>
+    This foundational data flows into the <strong>Process phase</strong>, the engine of transformation. Here, raw inputs are converted into structured information through <strong>OCR Extraction & Verification</strong>, which automates numerical extraction from submeter images while allowing for human verification. This stage standardizes records to eliminate the fragmentation of previous manual systems, enabling automated facility-level computations enhanced by AI-powered forecasting and anomaly detection.
+  </p>
+
+  <p>
+    The <strong>Output phase</strong> serves as the final step, translating processed data into actionable results. Through interactive dashboards and automated alerts, the system delivers precise demand forecasts for long-term planning and immediate notifications for unusual consumption spikes.
+  </p>
+
+  <div className="p-4">
+    <p className="italic font-medium">
+      Ultimately, this seamless transition from raw input to analytical output completes the IPO cycle, providing a proactive decision support mechanism that reduces resource wastage and promotes sustainable management practices campus-wide.
+    </p>
+  </div>
+</div>
             <p className="text-sm">
               This transition from raw input to analytical output aims to reduce
               resource wastage and promote sustainable management practices
-              campus-wide[cite: 388, 51].
+              campus-wide.
             </p>
           </div>
         ),
@@ -602,12 +607,20 @@ export const MANUSCRIPT_DATA = {
               <strong>Agile Development Methodology</strong> in the design and
               development of the proposed web-based water distribution
               monitoring and decision support system for Batangas State
-              University[cite: 394]. Agile is an iterative and flexible approach
+              University. Agile is an iterative and flexible approach
               that emphasizes continuous development, collaboration, and user
-              feedback[cite: 395]. The development process will follow a
-              structured sequence of phases: Requirements Gathering, Design,
-              Development, Testing, Deployment, and Evaluation[cite: 396].
+              feedback.
             </p>
+            <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
+              <img
+                src="src/images/agile.png"
+                alt="Agile Development Model"
+                className="max-w-full h-auto"
+              />
+              <p className="text-xs text-gray-500 mt-4 font-medium uppercase tracking-wider">
+                Figure 2: Agile Development Model
+              </p>
+            </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="p-3 border rounded-lg bg-gray-50">
                 <strong className="text-[#c72321]">
@@ -616,10 +629,9 @@ export const MANUSCRIPT_DATA = {
                 <p className="text-sm mt-1">
                   The researchers will conduct interviews and observations with
                   the assigned personnel of the FMO and Administration Services
-                  to understand the current manual processes[cite: 409].
+                  to understand the current manual processes.
                   Collected data will be analyzed to identify system
-                  requirements and organized into prioritized features[cite:
-                  410].
+                  requirements and organized into prioritized features.
                 </p>
               </div>
               <div className="p-3 border rounded-lg bg-gray-50">
@@ -628,8 +640,7 @@ export const MANUSCRIPT_DATA = {
                   Researchers will develop the system architecture, database
                   structure, and user interface[cite: 412]. Wireframes and
                   mock-ups will be created to illustrate user interactions,
-                  focusing on simplicity, clarity, and usability[cite: 413,
-                  414].
+                  focusing on simplicity, clarity, and usability.
                 </p>
               </div>
               <div className="p-3 border rounded-lg bg-gray-50">
@@ -637,45 +648,44 @@ export const MANUSCRIPT_DATA = {
                 <p className="text-sm mt-1">
                   The system will be built based on defined requirements, with
                   features divided into smaller tasks and developed
-                  incrementally[cite: 416, 417]. A critical component will be
+                  incrementally. A critical component will be
                   the integration of <strong>OCR</strong> to automate data
-                  extraction from submeter photo-logs[cite: 421].
+                  extraction from submeter photo-logs.
                 </p>
               </div>
               <div className="p-3 border rounded-lg bg-gray-50">
                 <strong className="text-[#c72321]">Testing Phase:</strong>
                 <p className="text-sm mt-1">
                   The system will be evaluated to ensure features function
-                  correctly and meet requirements[cite: 425]. This study will
+                  correctly and meet requirements. This study will
                   emphasize active client involvement through bi-weekly
                   consultations and Sprint Reviews with functional
-                  prototypes[cite: 427, 428].
+                  prototypes.
                 </p>
               </div>
               <div className="p-3 border rounded-lg bg-gray-50">
                 <strong className="text-[#c72321]">Deployment Phase:</strong>
                 <p className="text-sm mt-1">
                   The finalized system will be made accessible through web
-                  browsers for authorized users[cite: 431]. Users will be
+                  browsers for authorized users. Users will be
                   oriented on proper system use, ensuring a smooth transition
-                  from manual recording to a centralized digital platform[cite:
-                  432, 433].
+                  from manual recording to a centralized digital platform.
                 </p>
               </div>
               <div className="p-3 border rounded-lg bg-gray-50">
                 <strong className="text-[#c72321]">Review Phase:</strong>
                 <p className="text-sm mt-1">
                   The live platform will be assessed for its effectiveness in
-                  improving institutional data organization[cite: 434]. User
+                  improving institutional data organization. User
                   feedback will be gathered to evaluate performance and identify
-                  areas for further improvement or refinement[cite: 436, 437].
+                  areas for further improvement or refinement.
                 </p>
               </div>
             </div>
             <p className="text-sm italic border-t pt-2">
               This iterative flow will ensure that the development process
               concludes with a functional, high-performance system that supports
-              the long-term sustainability plan of the university[cite: 438].
+              the long-term sustainability plan of the university.
             </p>
           </div>
         ),
@@ -976,28 +986,27 @@ export const MANUSCRIPT_DATA = {
             <p>
               The Use Case Diagram of the <strong>BATSU-WISE System</strong>{" "}
               illustrates how the different stakeholders interact with the
-              proposed system to manage campus water resources[cite: 581].
+              proposed system to manage campus water resources.
             </p>
 
             {/* Placeholder for Use Case Diagram */}
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="/images/use-case-diagram.png"
+                src="src/images/use-case-diagram.png"
                 alt="Use Case Diagram of the BATSU-WISE System"
-                className="max-w-full h-auto rounded-lg shadow-sm"
+                className="max-w-full h-auto"
               />
               <p className="text-xs text-gray-500 mt-4">
-                Figure 4: Use Case Diagram of the BATSU-WISE System [cite: 582,
-                583]
+                Figure 4: Use Case Diagram of the BATSU-WISE System
               </p>
             </div>
 
             <p>
               As demonstrated in Figure 4, the system assists in monitoring
               water consumption, maintenance, water quality, forecasting, and
-              AI-based recommendations[cite: 607]. The identified actors each
+              AI-based recommendations. The identified actors each
               possess specific responsibilities and access levels within the
-              platform[cite: 608]:
+              platform:
             </p>
 
             <div className="space-y-4">
@@ -1008,10 +1017,10 @@ export const MANUSCRIPT_DATA = {
                 <p className="text-sm">
                   The <strong>GSO Personnel</strong> serve as the primary
                   interface for data collection, responsible for capturing and
-                  uploading submeter images[cite: 609, 610]. Integrated{" "}
+                  uploading submeter images. Integrated{" "}
                   <strong>OCR technology</strong> automatically extracts
                   numerical readings, allowing for real-time verification and
-                  correction before submission[cite: 611].
+                  correction before submission.
                 </p>
               </div>
 
@@ -1022,10 +1031,9 @@ export const MANUSCRIPT_DATA = {
                 <p className="text-sm">
                   The <strong>Admin Aide</strong> reviews digitized data and
                   manages school event records to help correlate usage spikes
-                  with specific activities[cite: 612, 613, 616]. Automated
+                  with specific activities. Automated
                   calculations allow the Aide to instantly view total
-                  consumption, streamlining institutional record-keeping[cite:
-                  614, 615].
+                  consumption, streamlining institutional record-keeping.
                 </p>
               </div>
 
@@ -1036,10 +1044,10 @@ export const MANUSCRIPT_DATA = {
                 <p className="text-sm">
                   The <strong>FMO Coordinator</strong> manages maintenance logs
                   and receives <strong>automated anomaly alerts</strong> for
-                  technical interventions[cite: 617, 618]. Simultaneously, the{" "}
+                  technical interventions. Simultaneously, the{" "}
                   <strong>Nurse</strong> encodes laboratory results to ensure
                   water potability data is integrated for campus health
-                  monitoring[cite: 620].
+                  monitoring.
                 </p>
               </div>
 
@@ -1052,9 +1060,9 @@ export const MANUSCRIPT_DATA = {
                   condensed analytics, demand predictions, and{" "}
                   <strong>AI-based recommendations</strong> to make informed
                   decisions regarding resource optimization and institutional
-                  safety[cite: 621, 622, 624]. The system also provides instant
+                  safety. The system also provides instant
                   alerts on water potability status to ensure a safe campus
-                  environment[cite: 625].
+                  environment.
                 </p>
               </div>
             </div>
@@ -1200,9 +1208,9 @@ export const MANUSCRIPT_DATA = {
             {/* Context Diagram Placeholder */}
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="/images/context-diagram.png"
+                src="src/images/context-diagram.png"
                 alt="Context Diagram of the BATSU-WISE System"
-                className="max-w-full h-auto rounded-lg shadow-sm"
+                className="max-w-full h-auto"
               />
               <p className="text-xs text-gray-500 mt-4">
                 Figure 5: Context Diagram of the BATSU-WISE System
@@ -1291,9 +1299,9 @@ export const MANUSCRIPT_DATA = {
 
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="/images/system-architecture.png"
+                src="src/images/system-architecture.png"
                 alt="System Architecture of the BATSU-WISE System"
-                className="max-w-full h-auto rounded-lg shadow-sm"
+                className="max-w-full h-auto"
               />
               <p className="text-xs text-gray-500 mt-4">
                 Figure 6: System Architecture of the BATSU-WISE System
@@ -1339,9 +1347,9 @@ export const MANUSCRIPT_DATA = {
 
             <div className="flex flex-col items-center justify-center p-8 border-2 border-dashed border-gray-300 rounded-xl bg-gray-50">
               <img
-                src="/images/data-flow-diagram.png"
+                src="src/images/data-flow-diagram.png"
                 alt="Data Flow Diagram of the BATSU-WISE System"
-                className="max-w-full h-auto rounded-lg shadow-sm"
+                className="max-w-full h-auto"
               />
               <p className="text-xs text-gray-500 mt-4">
                 Figure 7: Data Flow Diagram of the BATSU-WISE System
@@ -1574,9 +1582,9 @@ export const MANUSCRIPT_DATA = {
         content: (
           <div className="space-y-4">
             <p>
-              The backend infrastructure will be powered by <strong>Node.js</strong>{" "}
-              for high-speed concurrent processing, managing up to 30,000
-              connections efficiently.
+              The backend infrastructure will be powered by{" "}
+              <strong>Node.js</strong> for high-speed concurrent processing,
+              managing up to 30,000 connections efficiently.
             </p>
             <ul className="list-disc pl-5 text-sm space-y-2">
               <li>
@@ -1662,9 +1670,9 @@ export const MANUSCRIPT_DATA = {
         content: (
           <div className="space-y-4">
             <p>
-              The project will begin with a deep-dive analysis and the establishment
-              of a technical blueprint to ensure all features are grounded in
-              institutional needs.
+              The project will begin with a deep-dive analysis and the
+              establishment of a technical blueprint to ensure all features are
+              grounded in institutional needs.
             </p>
             <ul className="list-disc pl-5 text-sm space-y-2">
               <li>
@@ -1687,8 +1695,9 @@ export const MANUSCRIPT_DATA = {
         content: (
           <div className="space-y-4">
             <p>
-              The system will be built incrementally using <strong>Node.js</strong>{" "}
-              and <strong>React</strong> across three targeted sprints.
+              The system will be built incrementally using{" "}
+              <strong>Node.js</strong> and <strong>React</strong> across three
+              targeted sprints.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <div className="p-3 border rounded bg-white shadow-sm">
@@ -1730,8 +1739,8 @@ export const MANUSCRIPT_DATA = {
         content: (
           <div className="space-y-4">
             <p>
-              Following Agile principles, modules will undergo rigorous evaluation
-              and active client involvement to ensure reliability.
+              Following Agile principles, modules will undergo rigorous
+              evaluation and active client involvement to ensure reliability.
             </p>
             <ul className="list-disc pl-5 text-sm space-y-2">
               <li>
@@ -1758,8 +1767,8 @@ export const MANUSCRIPT_DATA = {
         content: (
           <div className="space-y-4">
             <p>
-              The final phases will focus on the formal transition to the digital
-              platform and assessing its long-term institutional impact.
+              The final phases will focus on the formal transition to the
+              digital platform and assessing its long-term institutional impact.
             </p>
             <ul className="list-disc pl-5 text-sm space-y-2">
               <li>
@@ -1768,8 +1777,8 @@ export const MANUSCRIPT_DATA = {
                 personnel on the PWA, AI alerts, and administrative dashboards.
               </li>
               <li>
-                <strong>Review and Evaluation:</strong> The live platform will be
-                assessed through qualitative and quantitative feedback to
+                <strong>Review and Evaluation:</strong> The live platform will
+                be assessed through qualitative and quantitative feedback to
                 measure improvements in monitoring efficiency.
               </li>
               <li>
