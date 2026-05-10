@@ -4,6 +4,7 @@ const PRIMARY = "#c72321";
 const NAV_ITEMS = [
   { id: "chapters", label: "Chapter Summaries", icon: Icons.book },
   { id: "qa", label: "Questions & Answers", icon: Icons.help },
+  { id: "links", label: "Important Links", icon: Icons.link },
 ];
 
 export default function Sidebar({ page, setPage, dark, collapsed, setCollapsed }) {

@@ -4,6 +4,7 @@ import Navbar from "./components/Layout/Navbar";
 import Chapters from "./pages/Chapters";
 import SectionDetail from "./pages/SectionDetail";
 import QA from "./pages/QA";
+import Links from "./pages/Resources";
 
 export default function App() {
   const [page, setPage] = useState("chapters");
@@ -41,6 +42,7 @@ export default function App() {
             />
           )}
           {page === "qa" && <QA dark={dark} />}
+          {page === "links" && <Links dark={dark} />}
         </main>
       </div>
     </div>
