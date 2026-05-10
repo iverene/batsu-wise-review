@@ -9,7 +9,7 @@ import Links from "./pages/Resources";
 export default function App() {
   const [page, setPage] = useState("chapters");
   const [dark, setDark] = useState(false);
-  const [collapsed, setCollapsed] = useState(false);
+  const [collapsed, setCollapsed] = useState(true);
   const [selectedSection, setSelectedSection] = useState(null);
 
   return (
@@ -24,7 +24,7 @@ export default function App() {
         setCollapsed={setCollapsed}
       />
       <div className="flex-1 flex flex-col">
-        <Navbar page={page} dark={dark} setDark={setDark} />
+        <Navbar page={page} dark={dark} setDark={setDark} setCollapsed={setCollapsed} />
         <main className="flex-1 w-full overflow-y-auto">
           {page === "chapters" && (
             <Chapters

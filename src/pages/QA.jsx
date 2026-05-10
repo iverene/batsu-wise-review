@@ -159,7 +159,7 @@ export default function QA({ dark }) {
               dark={dark}
               badge={`Chapter ${item.chapter} • ${item.category}`}
             >
-              <div className={`p-4 rounded-xl ${dark ? "bg-gray-900/50" : "bg-gray-50"}`} style={{ borderLeft: "4px solid #c72321" }}>
+              <div className={`p-4 rounded-xl ${dark ? "bg-gray-900/50" : "bg-gray-50"}`} >
                 <p className={`text-sm leading-relaxed whitespace-pre-wrap ${dark ? "text-gray-300" : "text-gray-700"}`}>
                   {item.answer}
                 </p>

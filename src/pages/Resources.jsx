@@ -1,6 +1,6 @@
 import React from 'react';
 
-const Resources = () => {
+const Resources = ({ dark }) => {
   const links = [
     {
       title: "Google Drive",
@@ -47,11 +47,13 @@ const Resources = () => {
   ];
 
   return (
-    <div className="p-6 lg:p-10 bg-transparent min-h-screen">
+    <div className={`p-6 lg:p-10 min-h-screen transition-colors duration-300 ${dark ? "bg-gray-900" : "bg-transparent"}`}>
       <div className="max-w-7xl mx-auto">
         <div className="mb-10">
-          <h1 className="text-3xl font-bold text-gray-900">Important Links</h1>
-          <p className="text-gray-500 mt-2">
+          <h1 className={`text-3xl font-bold ${dark ? "text-white" : "text-gray-900"}`}>
+            Important Links
+          </h1>
+          <p className={`${dark ? "text-gray-400" : "text-gray-500"} mt-2`}>
             A centralized directory for the BATSU-WISE project artifacts and research documentation.
           </p>
         </div>
@@ -63,7 +65,11 @@ const Resources = () => {
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group p-6 bg-white border border-gray-100 rounded-2xl shadow-sm hover:shadow-md hover:border-[#c72321] transition-all duration-300"
+              className={`group p-6 rounded-2xl shadow-sm border transition-all duration-300 ${
+                dark 
+                ? "bg-gray-800 border-gray-700 hover:border-[#c72321] shadow-none" 
+                : "bg-white border-gray-100 hover:shadow-md hover:border-[#c72321]"
+              }`}
             >
               <div className="flex items-center justify-between mb-4">
                 <div 
@@ -72,15 +78,19 @@ const Resources = () => {
                 >
                   {link.title.charAt(0)}
                 </div>
-                <span className="text-[10px] font-bold uppercase tracking-wider text-gray-400 bg-gray-50 px-2 py-1 rounded-md">
+                <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded-md ${
+                  dark ? "bg-gray-700 text-gray-400" : "bg-gray-50 text-gray-400"
+                }`}>
                   {link.category}
                 </span>
               </div>
               
-              <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-[#c72321] transition-colors">
+              <h3 className={`text-lg font-bold mb-2 group-hover:text-[#c72321] transition-colors ${
+                dark ? "text-white" : "text-gray-900"
+              }`}>
                 {link.title}
               </h3>
-              <p className="text-gray-400 text-xs leading-relaxed">
+              <p className={`text-xs leading-relaxed ${dark ? "text-gray-500" : "text-gray-400"}`}>
                 {link.description}
               </p>
               
